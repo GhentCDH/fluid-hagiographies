@@ -1,0 +1,48 @@
+{
+  "upload_type": "dataset",
+  "title": "Database of Fluid Hagiographies of Long Tenth-Century Lotharingia",
+  "description": "<p>This structured, machine-readable relational database, which is part of the research infrastructure M-PATCH (Ghent University), links 189 hagiographies composed in tenth-century Lotharingia to their full extant material record (c. 1,600 manuscripts and 800 printed editions). The data were extracted from analogue and digital sources, normalized, supplemented through original research, curated in a relational database, and deposited on a research data repository. Researchers can model manuscript transmission, examine the evidential basis of editions, and situate textual fluidity and plurality in the chronological, geographical, institutional, and cultural contexts of reproduction. The relational structure provides a reusable model for documenting the material record of other historical corpora.</p><p>The deposit contains the database as a single SQLite 3 file and <code>hagiographies.html</code>, a single-file viewer built on Pihka that opens the database in any browser with JavaScript.</p>",
+  "creators": [
+    {"name": "Vanderputten, Steven", "affiliation": "Ghent University"},
+    {"name": "Hellebaut, Lien", "affiliation": "Ghent University"},
+    {"name": "Breitbarth, Anne", "affiliation": "Ghent University"},
+    {"name": "Digiaro, Francesca", "affiliation": "Ghent University"},
+    {"name": "Ghiotto, Oshin", "affiliation": "Ghent University"},
+    {"name": "Moreel, Tibo", "affiliation": "Ghent University"},
+    {"name": "Huybrecht, Korneel", "affiliation": "Ghent University"},
+    {"name": "Adriaenssens, Loes", "affiliation": "Ghent University"},
+    {"name": "Gevaert, Servaas", "affiliation": "Ghent University"},
+    {"name": "Zeegers, Florine", "affiliation": "Ghent University"}
+  ],
+  "contributors": [
+    {"name": "Vanderputten, Steven", "affiliation": "Ghent University", "type": "ContactPerson"},
+    {"name": "Vanderputten, Steven", "affiliation": "Ghent University", "type": "Supervisor"},
+    {"name": "Hellebaut, Lien", "affiliation": "Ghent University", "type": "ProjectManager"},
+    {"name": "Six, Joren", "affiliation": "Ghent Centre for Digital Humanities, Ghent University", "type": "DataManager"},
+    {"name": "Peeters, Miel", "affiliation": "Ghent Centre for Digital Humanities, Ghent University", "type": "Producer"},
+    {"name": "Ghent Centre for Digital Humanities", "affiliation": "Ghent University", "type": "HostingInstitution"}
+  ],
+  "keywords": [
+    "historical texts",
+    "textual transmission",
+    "textual fluidity and plurality",
+    "manuscripts",
+    "editions",
+    "variation",
+    "medieval hagiographies",
+    "Lotharingia",
+    "Bibliotheca Hagiographica Latina",
+    "SQLite"
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "notes": "Created within the Medium-size Research Infrastructure project M-PATCH: Multidisciplinary Platform for Annotating Textual Corpora and Histories (http://m-patch.ugent.be), funded by the Research Foundation - Flanders (FWO), grant I004326N. Pihka is partly funded by the CLARIAH-VL+ International Research Infrastructure project (FWO, grant I001525N). Supported by GhentCDH (Ghent Centre for Digital Humanities), a core facility at Ghent University. Metadata language: English; the records concern Latin texts.",
+  "related_identifiers": [
+    {"identifier": "https://github.com/GhentCDH/Hagiographies", "relation": "isDerivedFrom", "resource_type": "software", "scheme": "url"},
+    {"identifier": "https://github.com/GhentCDH/Pihka", "relation": "requires", "resource_type": "software", "scheme": "url"},
+    {"identifier": "10.5334/johd.539", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.1484/J.SCRIPT.5.155876", "relation": "references", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "http://m-patch.ugent.be", "relation": "isPartOf", "scheme": "url"}
+  ]
+}

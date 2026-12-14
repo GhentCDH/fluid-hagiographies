@@ -1,0 +1,90 @@
+# Template, filled from the data paper draft (2026-12). Add version,
+# date-released, doi and ORCIDs per release; add preferred-citation once the
+# data paper is published.
+cff-version: 1.2.0
+message: "If you use this database, please cite it as below."
+type: dataset
+title: "Database of Fluid Hagiographies of Long Tenth-Century Lotharingia"
+abstract: >-
+  This structured, machine-readable relational database, which is part of the
+  research infrastructure M-PATCH (Ghent University), links 189 hagiographies
+  composed in tenth-century Lotharingia to their full extant material record
+  (c. 1,600 manuscripts and 800 printed editions). The data were extracted from
+  analogue and digital sources, normalized, supplemented through original
+  research, curated in a relational database, and deposited on a research data
+  repository. Researchers can model manuscript transmission, examine the
+  evidential basis of editions, and situate textual fluidity and plurality in
+  the chronological, geographical, institutional, and cultural contexts of
+  reproduction. The relational structure provides a reusable model for
+  documenting the material record of other historical corpora.
+authors:
+  - family-names: Vanderputten
+    given-names: Steven
+    email: steven.vanderputten@ugent.be
+    affiliation: "Department of History, Ghent University"
+  - family-names: Hellebaut
+    given-names: Lien
+    affiliation: Ghent University
+  - family-names: Breitbarth
+    given-names: Anne
+    affiliation: Ghent University
+  - family-names: Digiaro
+    given-names: Francesca
+    affiliation: Ghent University
+  - family-names: Ghiotto
+    given-names: Oshin
+    affiliation: Ghent University
+  - family-names: Moreel
+    given-names: Tibo
+    affiliation: Ghent University
+  - family-names: Huybrecht
+    given-names: Korneel
+    affiliation: Ghent University
+  - family-names: Adriaenssens
+    given-names: Loes
+    affiliation: Ghent University
+  - family-names: Gevaert
+    given-names: Servaas
+    affiliation: Ghent University
+  - family-names: Zeegers
+    given-names: Florine
+    affiliation: Ghent University
+  - family-names: Six
+    given-names: Joren
+    affiliation: "Ghent Centre for Digital Humanities, Ghent University"
+  - family-names: Peeters
+    given-names: Miel
+    affiliation: "Ghent Centre for Digital Humanities, Ghent University"
+keywords:
+  - historical texts
+  - textual transmission
+  - textual fluidity and plurality
+  - manuscripts
+  - editions
+  - variation
+  - medieval hagiographies
+license: CC-BY-SA-4.0
+repository: "https://github.com/GhentCDH/fluid-hagiographies"
+repository-code: "https://github.com/GhentCDH/Hagiographies"
+url: "http://m-patch.ugent.be"
+references:
+  - type: article
+    title: "Towards Multidisciplinary Annotation of Fluid Historical Corpora Using Linked Data"
+    authors:
+      - family-names: Breitbarth
+        given-names: Anne
+      - family-names: Birkholz
+        given-names: "J. M."
+      - family-names: Six
+        given-names: Joren
+      - family-names: Vanderputten
+        given-names: Steven
+    journal: "Journal of Open Humanities Data"
+    volume: 12
+    year: 2026
+    doi: 10.5334/johd.539
+  - type: software
+    title: "Pihka"
+    authors:
+      - name: "Ghent Centre for Digital Humanities"
+    repository-code: "https://github.com/GhentCDH/Pihka"
