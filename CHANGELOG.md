@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.1.2 (2026-12-16)
+
+- Source: PRD PostgreSQL database, `public` schema, migration level 064 (65 applied); migrations 065, 066, 067, 068, 069 not yet applied there
+- Code: GhentCDH/Hagiographies `2bead71` (main); Dataflow `v0.1.0`
+- Rows: text 189, manuscript 1596, codex 994, edition 804, publication 323, codex_link 2390
+- sha256: `hagiographies.sqlite` 8b2cca3fc5cecace6d19d51d25b5fe4c8ee51df70d0577fb511fad0173bd863e
+- sha256: `docs/hagiographies.html` b5aa46bdef7bb75804d88a30cd5c6762233b70d92ebd55bfa9332ac65822a288
+- DOI: to be assigned (Zenodo)
+
+Changes:
+
+- Updated Pihka to c0cbff6. List and record maps now fill the available viewport, with filters below the map on small screens.
+- The viewer uses UGent yellow for sliders and highlights, Panno for headings and controls, and Arial for reading text and data.
+
 ## v0.1.1 (2026-12-14)
 
 - Source: PRD PostgreSQL database, `public` schema, migration level 064 (65 applied); migrations 065, 066, 067, 068, 069 not yet applied there
