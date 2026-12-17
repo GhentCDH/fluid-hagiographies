@@ -6,12 +6,14 @@
 - Code: GhentCDH/Hagiographies `cca01c6` (release/fluid-hagiographies-0.1.4); Dataflow `v0.1.0`
 - Rows: text 189, manuscript 1596, codex 994, edition 804, publication 323, codex_link 2390
 - sha256: `hagiographies.sqlite` 8b2cca3fc5cecace6d19d51d25b5fe4c8ee51df70d0577fb511fad0173bd863e
-- sha256: `docs/hagiographies.html` e2c111f8a1de39a3ce782f365c20d37505b705421a8fa5842221e62841b75668
-- DOI: to be assigned (Zenodo)
+- Archived release sha256: `docs/hagiographies.html` e2c111f8a1de39a3ce782f365c20d37505b705421a8fa5842221e62841b75668
+- DOI (all versions): https://doi.org/10.5281/zenodo.25332133
 
 Changes:
 
 - Updated the site title, navigation, database diagram, project credits and citation. Added a feedback contact and explained the relationships between records.
+
+The GitHub Pages viewer and repository documentation were updated after publication to include the Zenodo DOI. The database is unchanged. See `SHA256SUMS` for the current files.
 
 ## v0.1.3 (2026-12-17)
 

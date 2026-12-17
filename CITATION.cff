@@ -1,9 +1,7 @@
-# Template, filled from the data paper draft (2026-12). Add version,
-# date-released, doi and ORCIDs per release; add preferred-citation once the
-# data paper is published.
 cff-version: 1.2.0
 message: "If you use this database, please cite it as below."
 type: dataset
+doi: "10.5281/zenodo.25332133"
 title: "Database of Fluid Hagiographies of Long Tenth-Century Lotharingia"
 abstract: >-
   This structured, machine-readable relational database, which is part of the
