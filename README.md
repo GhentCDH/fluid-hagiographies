@@ -2,10 +2,10 @@
 
 M-PATCH, Ghent University
 
-- **Version:** 0.1.2
+- **Version:** 0.1.3
 - **DOI:** to be assigned
-- **Export date:** 2026-12-16 (date of the SQLite export)
-- **Built:** 2026-12-16T09:44:21Z (code 2bead71, Pihka c0cbff6)
+- **Export date:** 2026-12-17 (date of the SQLite export)
+- **Built:** 2026-12-17T08:43:41Z (code f08c305, Pihka c0cbff6)
 - **Online (always the latest version):** https://ghentcdh.github.io/fluid-hagiographies/
 - **Repository:** https://github.com/GhentCDH/fluid-hagiographies
 
@@ -22,7 +22,7 @@ M-PATCH, Ghent University
   Safari 16.4+). It needs no installation and no server. It embeds an
   identical copy of `hagiographies.sqlite` (the front page shows its sha256)
   and opens it in memory; the deposited database file is never changed.
-  sha256 `b5aa46bdef7bb75804d88a30cd5c6762233b70d92ebd55bfa9332ac65822a288`
+  sha256 `d6ba632ee9a92a5ac038d0065a5b96fc3d8d833d76185528420950033fb00e4b`
 - **`SHA256SUMS`**: checksums of both files (check with: `sha256sum -c SHA256SUMS`).
 - **`README.md`** and **`README.txt`**: this text (identical files).
 

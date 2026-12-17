@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.1.3 (2026-12-17)
+
+- Source: PRD PostgreSQL database, `public` schema, migration level 064 (65 applied); migrations 065, 066, 067, 068, 069 not yet applied there
+- Code: GhentCDH/Hagiographies `f08c305` (main); Dataflow `v0.1.0`
+- Rows: text 189, manuscript 1596, codex 994, edition 804, publication 323, codex_link 2390
+- sha256: `hagiographies.sqlite` 8b2cca3fc5cecace6d19d51d25b5fe4c8ee51df70d0577fb511fad0173bd863e
+- sha256: `docs/hagiographies.html` d6ba632ee9a92a5ac038d0065a5b96fc3d8d833d76185528420950033fb00e4b
+- DOI: to be assigned (Zenodo)
+
+Changes:
+
+- Updated the homepage introduction to describe the corpus, its research scope, M-PATCH and the standalone browser.
+
 ## v0.1.2 (2026-12-16)
 
 - Source: PRD PostgreSQL database, `public` schema, migration level 064 (65 applied); migrations 065, 066, 067, 068, 069 not yet applied there
